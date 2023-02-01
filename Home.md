@@ -4,7 +4,7 @@
 
 ## 💟 Contents
 
-### [CH01 Intro](https://github.com/KimMinyeong09/deep_learnig.wiki.git)
+### [CH01 Intro](https://github.com/KimMinyeong09/deep_learnig/wiki/CH01)
 
 ### CH02
 
