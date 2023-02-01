@@ -6,9 +6,9 @@
 
 ### [CH01 Intro](https://github.com/KimMinyeong09/deep_learnig/wiki/CH01)
 
-### CH02
+### [CH02](https://github.com/KimMinyeong09/deep_learnig/wiki/CH02)
 
-### CH03 신경망(neural network)
+### [CH03 신경망(neural network)](https://github.com/KimMinyeong09/deep_learnig/wiki/CH03)
 
 ---
 
