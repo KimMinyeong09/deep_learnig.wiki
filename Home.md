@@ -10,7 +10,7 @@
 
 ### CH03 신경망(neural network)
 1. 퍼셉트론(perceptron)
-    * [퍼셉트론(perceptron)](https://github.com/KimMinyeong09/deep_learnig/wiki/CH03-1)-%ED%8D%BC%EC%85%89%ED%8A%B8%EB%A1%A0(perceptron))
+    * [퍼셉트론(perceptron)](https://github.com/KimMinyeong09/deep_learnig/wiki/CH03-1)-퍼셉트론(perceptron))
     * 퍼셉트론의 한계
     * 다층 퍼셉트론(multi-layer perceptron)
 
