@@ -4,12 +4,17 @@
 
 ## 💟 Contents
 
-### [CH01 Intro](https://github.com/KimMinyeong09/deep_learnig/wiki/CH01)
+### CH01 Intro
 
-### [CH02](https://github.com/KimMinyeong09/deep_learnig/wiki/CH02)
+### CH02
 
-### [CH03 신경망(neural network)](https://github.com/KimMinyeong09/deep_learnig/wiki/CH03)
+### CH03 신경망(neural network)
+1. 퍼셉트론(perceptron)
+    * 퍼셉트론(perceptron)
+    * 퍼셉트론의 한계
+    * 다층 퍼셉트론(multi-layer perceptron)
 
+2. 오차역전파
 ---
 
 ## 💟 Reference
