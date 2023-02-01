@@ -3,35 +3,12 @@
 > Deeplearning, 자연어처리(NLP) 등과 관련된 공부 내용 정리
 
 ## 💟 Contents
-<!--Ch 01-->
-<details>
-<summary>CH01 Intro</summary>
-<div markdown="1">       
 
-😎숨겨진 내용😎
+### CH01 Intro
 
-</div>
-</details>
+### CH02
 
-<!--Ch 02-->
-<details>
-<summary>CH02</summary>
-<div markdown="1">       
-
-😎숨겨진 내용😎
-
-</div>
-</details>
-
-<!--Ch 03-->
-<details>
-<summary>CH03 신경망(neural network)</summary>
-<div markdown="1">       
-
-😎숨겨진 내용😎
-
-</div>
-</details>
+### CH03 신경망(neural network)
 
 ---
 
